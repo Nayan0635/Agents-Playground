@@ -1,4 +1,4 @@
-langchain
+langchain[mcp]>=1.4.0
 langchain-community
 langchain-openai
 langchain-google-genai
@@ -11,3 +11,4 @@ langgraph
 langsmith
 
 langchain_tavily
+mcp[cli]>=2.3.0
